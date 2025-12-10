@@ -1,0 +1,10 @@
+calculate_system_load:
+  - test_calculate_with_valid_params
+  - test_calculate_with_zero_arrival_rate
+  - test_calculate_with_zero_service_rate
+  - test_calculate_with_zero_executors
+  - test_calculate_load_less_than_one
+  - test_calculate_load_greater_than_one
+  - test_calculate_load_equals_one
+  - test_calculate_accuracy
+

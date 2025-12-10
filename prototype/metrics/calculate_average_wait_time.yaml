@@ -1,0 +1,8 @@
+calculate_average_wait_time:
+  - test_calculate_with_valid_data
+  - test_calculate_with_empty_list
+  - test_calculate_with_single_value
+  - test_calculate_with_zero_wait_times
+  - test_calculate_accuracy
+  - test_calculate_with_negative_values
+

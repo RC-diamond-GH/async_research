@@ -1,0 +1,10 @@
+Task:
+  - test_init_with_all_params
+  - test_init_with_minimal_params
+  - test_task_id_generation
+  - test_task_creation_time
+  - test_task_processing_time
+  - test_task_priority
+  - test_task_equality
+  - test_task_comparison
+

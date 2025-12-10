@@ -1,0 +1,11 @@
+EventLoopSimulator:
+  - test_init_with_valid_params
+  - test_init_with_invalid_params
+  - test_add_task
+  - test_get_ready_tasks
+  - test_process_tasks
+  - test_simulate_one_iteration
+  - test_simulate_until_completion
+  - test_handle_empty_ready_queue
+  - test_handle_concurrent_tasks
+

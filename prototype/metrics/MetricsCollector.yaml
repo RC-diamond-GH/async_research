@@ -1,0 +1,9 @@
+MetricsCollector:
+  - test_init
+  - test_record_wait_time
+  - test_record_completion_time
+  - test_get_all_metrics
+  - test_reset_metrics
+  - test_metrics_accumulation
+  - test_metrics_with_empty_data
+

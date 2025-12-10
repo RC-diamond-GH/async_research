@@ -1,0 +1,9 @@
+run_experiment:
+  - test_run_experiment_with_all_schedulers
+  - test_run_experiment_with_single_scheduler
+  - test_run_experiment_with_load_range
+  - test_run_experiment_returns_results
+  - test_run_experiment_collects_metrics
+  - test_run_experiment_with_different_configs
+  - test_run_experiment_handles_errors
+

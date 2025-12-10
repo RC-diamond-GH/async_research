@@ -1,0 +1,10 @@
+run_simulation:
+  - test_run_simulation_with_fifo_scheduler
+  - test_run_simulation_with_spt_scheduler
+  - test_run_simulation_with_priority_scheduler
+  - test_run_simulation_with_different_loads
+  - test_run_simulation_returns_metrics
+  - test_run_simulation_handles_empty_task_list
+  - test_run_simulation_with_zero_executors
+  - test_run_simulation_with_high_load
+

@@ -1,0 +1,8 @@
+calculate_throughput:
+  - test_calculate_with_valid_data
+  - test_calculate_with_time_window
+  - test_calculate_with_zero_completions
+  - test_calculate_with_empty_data
+  - test_calculate_accuracy
+  - test_calculate_with_different_time_units
+

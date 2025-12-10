@@ -1,0 +1,9 @@
+generate_plot:
+  - test_generate_plot_with_valid_data
+  - test_generate_plot_with_all_strategies
+  - test_generate_plot_saves_file
+  - test_generate_plot_with_empty_data
+  - test_generate_plot_axis_labels
+  - test_generate_plot_legend
+  - test_generate_plot_with_different_formats
+

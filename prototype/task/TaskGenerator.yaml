@@ -1,0 +1,10 @@
+TaskGenerator:
+  - test_init_with_arrival_rate
+  - test_init_with_service_rate
+  - test_generate_task_returns_task
+  - test_generate_task_with_poisson_arrival
+  - test_generate_task_with_exponential_service
+  - test_generate_multiple_tasks
+  - test_generate_tasks_within_time_window
+  - test_generate_tasks_with_different_types
+

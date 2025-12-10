@@ -1,0 +1,6 @@
+priority:
+  - test_priority_returns_priority_scheduler
+  - test_priority_with_default_params
+  - test_priority_with_custom_params
+  - test_priority_with_weight_config
+

@@ -1,0 +1,8 @@
+SPTScheduler:
+  - test_init
+  - test_schedule_orders_by_processing_time
+  - test_schedule_with_estimated_times
+  - test_get_next_returns_shortest_first
+  - test_schedule_with_equal_processing_times
+  - test_schedule_with_missing_estimates
+

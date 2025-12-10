@@ -1,0 +1,5 @@
+fifo:
+  - test_fifo_returns_fifo_scheduler
+  - test_fifo_with_default_params
+  - test_fifo_with_custom_params
+

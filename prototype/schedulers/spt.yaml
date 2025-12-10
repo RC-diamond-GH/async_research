@@ -1,0 +1,5 @@
+spt:
+  - test_spt_returns_spt_scheduler
+  - test_spt_with_default_params
+  - test_spt_with_custom_params
+

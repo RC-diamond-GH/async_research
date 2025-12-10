@@ -1,0 +1,9 @@
+PriorityScheduler:
+  - test_init
+  - test_schedule_orders_by_priority
+  - test_schedule_with_weights
+  - test_get_next_returns_highest_priority
+  - test_schedule_prevents_starvation
+  - test_schedule_with_equal_priorities
+  - test_schedule_with_negative_priorities
+

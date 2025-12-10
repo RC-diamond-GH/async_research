@@ -1,0 +1,8 @@
+FIFOScheduler:
+  - test_init
+  - test_schedule_maintains_order
+  - test_schedule_with_single_task
+  - test_schedule_with_multiple_tasks
+  - test_get_next_returns_in_order
+  - test_empty_queue_returns_none
+

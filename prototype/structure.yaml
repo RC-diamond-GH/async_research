@@ -1,0 +1,35 @@
+# 项目代码结构规划
+# 用于异步系统调度策略性能研究的仿真模拟
+
+main.py:
+  - main
+
+simulator.py:
+  - EventLoopSimulator
+  - run_simulation
+
+schedulers.py:
+  - FIFOScheduler
+  - SPTScheduler
+  - PriorityScheduler
+  - fifo
+  - spt
+  - priority
+
+task.py:
+  - Task
+  - TaskGenerator
+
+metrics.py:
+  - MetricsCollector
+  - calculate_average_wait_time
+  - calculate_throughput
+
+experiment.py:
+  - ExperimentConfig
+  - run_experiment
+  - generate_plot
+
+utils.py:
+  - calculate_system_load
+
